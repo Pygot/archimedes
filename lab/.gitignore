@@ -1,0 +1,12 @@
+archlab.exe
+archlab_cli.exe
+test_engine.exe
+test_vault.exe
+test_e2e.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+*.log
+*.err
+*.bin
